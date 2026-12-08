@@ -1,17 +1,17 @@
 # Edit this file first. Leave a value blank ("") to hide that feature.
 
-title: Your Site Name
-description: One line about what you make.
+title: Video blog template demo
+description: A demo of the video blog template. Sample content, not a real site.
 
 # Your site's address.
 # If your repository is named yourname.github.io, leave baseurl blank.
 # For any other repository name, set baseurl to "/repository-name".
-url: https://yourname.github.io
-baseurl: ""
+url: https://robertschank.github.io
+baseurl: "/video-blog-demo"
 
 author:
-  name: Your Name
-  tagline: A sentence about what you make.
+  name: Mara Ellis
+  tagline: Woodworking and natural building, filmed in a backyard shop.
   photo: ""            # for example /assets/profile.jpg (upload the image into the assets folder)
 
 # Sidebar menu. A Support link is added automatically when _data/tiers.yml has tiers.
@@ -23,13 +23,13 @@ nav:
 
 # Tips. Any link works: a Stripe Payment Link, Ko-fi, Liberapay, PayPal and so on.
 support:
-  tip_link: ""
+  tip_link: "https://example.com/tip"
   tip_label: Leave a tip
-  manage_link: ""      # optional, for example your Stripe customer portal link
+  manage_link: "https://example.com/manage"
 
 # Email list. Paste the form address from your email service's embed form.
 email_list:
-  form_action: ""
+  form_action: "https://example.com/subscribe"
   field_name: email    # the name of the email field in your service's embed code
   hidden_fields: {}    # extra hidden fields from the embed code, for example {embed: "1"}
   heading: Email list
