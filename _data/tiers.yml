@@ -8,11 +8,11 @@
   perks:
     - A monthly update email
     - Your name in the credits
-  link: ""
+  link: "https://example.com/supporter"
 
 - name: Patron
   price: $15 / month
   perks:
     - Everything above
     - Vote on the next project
-  link: ""
+  link: "https://example.com/patron"

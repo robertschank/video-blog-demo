@@ -2,6 +2,8 @@
 title: About
 permalink: /about/
 ---
-I'm Mara. I build furniture and garden structures with hand tools and local materials, and film the process start to finish. New videos most weeks.
+This is a demo of the [video blog template](https://github.com/robertschank/video-blog-template). Mara Ellis and everything on this site is made up.
 
-This is the About page. Replace this text with your own: who you are, what you make, and how to reach you. The file is `about.md` in the main folder.
+The email box, tip button and support links point to example.com placeholders, so they don't do anything real. In a real site they would go to your own email service and payment links.
+
+To make your own, open the template and click **Use this template**.
